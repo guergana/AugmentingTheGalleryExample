@@ -19,3 +19,7 @@ Tools used:
 - Wikimedia Commons for loading the artwork images, since we were having trouble with the CORS configuratio of the Museum's API. [Link](https://commons.wikimedia.org/wiki/Commons:Commons_API)
 - The Chicago Art Institute Open Api . [Link](https://api.artic.edu/docs/)
 - Wikidata Query Service. [https://query.wikidata.org](https://query.wikidata.org)
+
+## Session 14
+
+Integrate Github Copilot in your development workflow.
